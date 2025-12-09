@@ -2,87 +2,80 @@
 @tailwind components;
 @tailwind utilities;
 
-/* LIGHT MODE */
+/* GEN-Z DARK RAVE THEME - DARK MODE ONLY */
 :root {
-  --button-outline: rgba(0,0,0, .10);
-  --badge-outline: rgba(0,0,0, .05);
-  --opaque-button-border-intensity: -8;
-  --elevate-1: rgba(0,0,0, .03);
-  --elevate-2: rgba(0,0,0, .08);
-  --background: 0 0% 100%;
-  --foreground: 0 0% 8%;
-  --border: 270 3% 92%;
-  --card: 0 0% 98%;
-  --card-foreground: 0 0% 8%;
-  --card-border: 270 3% 95%;
-  --sidebar: 270 4% 96%;
-  --sidebar-foreground: 270 4% 12%;
-  --sidebar-border: 270 4% 93%;
-  --sidebar-primary: 285 85% 45%;
-  --sidebar-primary-foreground: 285 85% 98%;
-  --sidebar-accent: 270 6% 91%;
-  --sidebar-accent-foreground: 270 6% 15%;
-  --sidebar-ring: 285 85% 45%;
-  --popover: 270 4% 94%;
-  --popover-foreground: 270 4% 10%;
-  --popover-border: 270 4% 90%;
-  --primary: 285 85% 32%;
-  --primary-foreground: 285 85% 98%;
-  --secondary: 270 6% 90%;
-  --secondary-foreground: 270 6% 14%;
-  --muted: 270 5% 92%;
-  --muted-foreground: 270 5% 35%;
-  --accent: 270 8% 93%;
-  --accent-foreground: 270 8% 18%;
-  --destructive: 0 84% 32%;
-  --destructive-foreground: 0 84% 98%;
-  --input: 270 8% 75%;
-  --ring: 285 85% 45%;
-  --chart-1: 285 75% 35%;
-  --chart-2: 195 80% 35%;
-  --chart-3: 320 70% 35%;
-  --chart-4: 45 75% 35%;
-  --chart-5: 165 70% 30%;
-  --font-sans: Open Sans, sans-serif;
+  --button-outline: rgba(255,255,255, .10);
+  --badge-outline: rgba(255,255,255, .05);
+  --opaque-button-border-intensity: 9;
+  --elevate-1: rgba(255,255,255, .04);
+  --elevate-2: rgba(255,255,255, .09);
+  --background: 270 15% 5%;
+  --foreground: 270 10% 90%;
+  --border: 270 10% 18%;
+  --card: 270 12% 8%;
+  --card-foreground: 270 8% 92%;
+  --card-border: 270 15% 15%;
+  --sidebar: 270 12% 10%;
+  --sidebar-foreground: 270 8% 92%;
+  --sidebar-border: 270 10% 16%;
+  --sidebar-primary: 280 100% 60%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 270 15% 16%;
+  --sidebar-accent-foreground: 270 8% 92%;
+  --sidebar-ring: 280 100% 60%;
+  --popover: 270 12% 10%;
+  --popover-foreground: 270 8% 92%;
+  --popover-border: 270 10% 18%;
+  --primary: 280 100% 60%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 195 100% 50%;
+  --secondary-foreground: 0 0% 0%;
+  --muted: 270 10% 15%;
+  --muted-foreground: 270 8% 60%;
+  --accent: 320 100% 55%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 85% 50%;
+  --destructive-foreground: 0 0% 100%;
+  --input: 270 12% 20%;
+  --ring: 280 100% 60%;
+  --chart-1: 280 100% 60%;
+  --chart-2: 195 100% 50%;
+  --chart-3: 320 100% 55%;
+  --chart-4: 120 100% 45%;
+  --chart-5: 45 100% 50%;
+  --font-sans: 'Space Grotesk', sans-serif;
   --font-serif: Georgia, serif;
-  --font-mono: Menlo, monospace;
+  --font-mono: 'JetBrains Mono', monospace;
+  --font-display: 'Orbitron', sans-serif;
   --radius: .5rem;
-  --shadow-2xs: 0px 2px 0px 0px hsl(270 4% 10% / 0.02);
-  --shadow-xs: 0px 2px 0px 0px hsl(270 4% 10% / 0.03);
-  --shadow-sm: 0px 2px 0px 0px hsl(270 4% 10% / 0.03), 0px 1px 2px -1px hsl(270 4% 10% / 0.04);
-  --shadow: 0px 2px 0px 0px hsl(270 4% 10% / 0.04), 0px 1px 2px -1px hsl(270 4% 10% / 0.05);
-  --shadow-md: 0px 2px 0px 0px hsl(270 4% 10% / 0.04), 0px 2px 4px -1px hsl(270 4% 10% / 0.06);
-  --shadow-lg: 0px 2px 0px 0px hsl(270 4% 10% / 0.05), 0px 4px 6px -1px hsl(270 4% 10% / 0.08);
-  --shadow-xl: 0px 2px 0px 0px hsl(270 4% 10% / 0.06), 0px 8px 10px -1px hsl(270 4% 10% / 0.10);
-  --shadow-2xl: 0px 2px 0px 0px hsl(270 4% 10% / 0.08);
+  --shadow-2xs: 0px 2px 0px 0px hsl(270 15% 3% / 0.20);
+  --shadow-xs: 0px 2px 0px 0px hsl(270 15% 3% / 0.25);
+  --shadow-sm: 0px 2px 0px 0px hsl(270 15% 3% / 0.25), 0px 1px 2px -1px hsl(270 15% 3% / 0.30);
+  --shadow: 0px 2px 0px 0px hsl(270 15% 3% / 0.30), 0px 1px 2px -1px hsl(270 15% 3% / 0.35);
+  --shadow-md: 0px 2px 0px 0px hsl(270 15% 3% / 0.30), 0px 2px 4px -1px hsl(270 15% 3% / 0.40);
+  --shadow-lg: 0px 2px 0px 0px hsl(270 15% 3% / 0.35), 0px 4px 6px -1px hsl(270 15% 3% / 0.45);
+  --shadow-xl: 0px 2px 0px 0px hsl(270 15% 3% / 0.40), 0px 8px 10px -1px hsl(270 15% 3% / 0.50);
+  --shadow-2xl: 0px 2px 0px 0px hsl(270 15% 3% / 0.50);
   --tracking-normal: 0em;
   --spacing: 0.25rem;
+  --neon-cyan: 195 100% 50%;
+  --neon-magenta: 320 100% 55%;
+  --neon-purple: 280 100% 60%;
+  --neon-green: 120 100% 45%;
+  --neon-pink: 340 100% 60%;
 
-/* Fallback for older browsers */
   --sidebar-primary-border: hsl(var(--sidebar-primary));
   --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  /* Fallback for older browsers */
   --sidebar-accent-border: hsl(var(--sidebar-accent));
   --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  /* Fallback for older browsers */
   --primary-border: hsl(var(--primary));
   --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  /* Fallback for older browsers */
   --secondary-border: hsl(var(--secondary));
   --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  /* Fallback for older browsers */
   --muted-border: hsl(var(--muted));
   --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  /* Fallback for older browsers */
   --accent-border: hsl(var(--accent));
   --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  /* Fallback for older browsers */
   --destructive-border: hsl(var(--destructive));
   --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 }
