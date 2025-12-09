@@ -1,0 +1,89 @@
+4. Barba.js integration for seamless transitions between main pages, or a Next.js-compatible transition system that reproduces barba behavior.
+5. CMS-ready data: projects, education, experience stored in a JSON / TS file (content source) so user can edit easily.
+6. Contact form that sends an email via a serverless API route (use nodemailer + env variable note, or instructions for Formspree).
+7. README with setup, scripts, deployment steps (Vercel preferred).
+8. Tests: basic unit tests for one major component (example).
+9. CI: GitHub Actions basic build/test step (optional).
+
+ACCEPTANCE CRITERIA (how I will verify)
+• Site builds and runs with npm run dev and npm run build succeeds.
+• Hero 3D scene visible on home and interactive on mouse.
+• Navigating between pages uses smooth transitions (barba-like) and shows no layout flicker.
+• Contact form attempts to send (or shows success simulation) and validation works.
+• Projects page lists at least one project (GIRLS HOSTAL MANAGEMENT SYSTEM) with description, tech list, and one demo link placeholder.
+• Responsive check at 375px and 1920px.
+• Lighthouse score: performance >= 50 (acceptable for 3D), accessibility >= 90, best effort.
+
+SCAFFOLD / FILE STRUCTURE (recommend)
+/src
+  /app or /pages
+  /components
+    /Hero3D.tsx
+    /Nav.tsx
+    /Footer.tsx
+    /ProjectCard.tsx
+    /ContactForm.tsx
+  /lib
+    /barbaIntegration.ts
+    /threeUtils.ts
+  /data
+    resume.json (use provided personal data)
+  /styles
+    globals.css (Tailwind + theme tokens)
+  /public
+    images, gltf, certificates
+.next.config.js
+tailwind.config.js
+package.json
+README.md
+
+SAMPLE DATA FILE (/src/data/resume.json) — include exactly:
+{
+  "name": "Vaishanvi Kumari",
+  "phone": "6202169845",
+  "email": "vaishnavikumari04062004@gmail.com",
+  "address": "AT+P.O-NARMA (WEST) MUZAFFARPUR - 843129",
+  "education": [
+    { "level": "10", "school": "RAM PYARI HIGH SCHOOL, NARMA MUZAFFARPUR" },
+    { "level": "12", "school": "VISHNU DEV NARAYAN SINGH INTER COLLEGE" },
+    { "level": "UG", "school": "ARCADE BUSINESS COLLEGE, RAJENDRA NAGAR, PATNA" }
+  ],
+  "projects": [
+    {
+      "title": "GIRLS HOSTEL MANAGEMENT SYSTEM",
+      "summary": "Hostel admissions, room allocations, attendance and fee tracking dashboard.",
+      "tech": ["Next.js", "TypeScript", "React", "Node", "Postgres or Firebase"],
+      "link": ""
+    }
+  ],
+  "certificates": [],
+  "publicWorks": []
+}
+
+IMPLEMENTATION NOTES & BOUNDARIES FOR AGENT
+• Keep 3D scene lightweight — prefer procedural shapes or small glTF file < 300 KB.
+• If using react-three-fiber, include Suspense fallback for SSR compatibility and show a 2D hero fallback for non-WebGL.
+• Barba.js is not Next-native: implement a thin adapter that lets barba control transitions between page containers or use Next.js route events + context to simulate barba effects. Provide both options and default to Next-compatible approach if barba conflicts with server rendering.
+• Do not include any external tracking scripts. No analytics needed in MVP.
+• Provide comments for where Vaishanvi can replace images/text.
+
+DEVELOPMENT SCRIPTS (add to package.json)
+"dev": "next dev",
+"build": "next build",
+"start": "next start",
+"lint": "next lint",
+"format": "prettier --write ."
+
+DEPLOYMENT
+• Add a short README section: set env vars (SMTP credentials if contact form), then vercel or connect GitHub repo to Vercel for automatic deploy.
+
+TESTS & QA
+• Manual test plan for agent to include:
+  1. Load home page and confirm hero 3D rotates and responds to cursor.
+  2. Navigate to Projects -> Experience and confirm transitions run.
+  3. Submit contact form with valid/invalid email to check validation.
+  4. Lighthouse snapshot and mobile view check.
+
+PRIORITY & ESTIMATES (for agent only, optional)
+• Phase 1 (MVP): pages, styling, hero 3D (interactive), transitions, contact form simulation.
+• Phase 2: polish, deploy, CI, certificates, small unit test.
