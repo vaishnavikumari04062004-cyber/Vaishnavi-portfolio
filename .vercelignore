@@ -1,0 +1,15 @@
+node_modules
+dist
+.vercel
+.env.local
+.env.*.local
+*.log
+.DS_Store
+.vscode
+.idea
+attached_assets
+server
+script
+design_guidelines.md
+drizzle.config.ts
+
